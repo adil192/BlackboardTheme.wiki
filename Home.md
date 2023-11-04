@@ -2,6 +2,10 @@
 
 Here I will outline the changes I've made over time...
 
+### 20231104
+
+- Added a second script to add keyboard shortcuts to the Blackboard video player (see the [README][README] for instructions)
+
 ### 20231103
 
 - Fixed the optional script sometimes not working
@@ -14,3 +18,5 @@ Here I will outline the changes I've made over time...
 ### 20231029
 
 - Fixed videos getting cropped weirdly
+
+[README]: https://github.com/adil192/BlackboardTheme
