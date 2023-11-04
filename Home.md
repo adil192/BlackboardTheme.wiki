@@ -5,6 +5,10 @@ Here I will outline the changes I've made over time...
 ### 20231104
 
 - Added a second script to add keyboard shortcuts to the Blackboard video player (see the [README][README] for instructions)
+    - Left and right arrow keys to skip 10 seconds
+    - Up and down arrow keys to increase/decrease volume
+    - Spacebar to play/pause
+    - F key to toggle fullscreen
 
 ### 20231103
 
